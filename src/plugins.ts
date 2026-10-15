@@ -901,6 +901,15 @@ export const plugins: PluginInfoBase[] = [
     discoverReleases: true,
   },
   {
+    repo: 'DreamPerday/PaperLens-Zotero',
+    releases: [],
+    tags: [
+      'ai',
+      'reader',
+    ],
+    discoverReleases: true,
+  },
+  {
     repo: 'DrinkTea905/zotero-paper-outline',
     releases: [
       {
