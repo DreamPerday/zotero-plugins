@@ -938,8 +938,8 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'DreamPerday/PaperLens-Zotero',
-    summaryZh: '帮助读懂和核对论文：在 PDF 侧栏生成结构化概览与全文注解，并支持选文、图片问答、翻译和证据核对。',
-    keywords: ['论文精读', '结构化概览', '全文注解', '图片问答', '选文翻译', '证据核对'],
+    summaryZh: '面向 Zotero PDF 阅读的 AI 论文助手：生成覆盖摘要、方法、实验结果、贡献、局限和结论的结构化概览，按原文段落生成全文注解并解释术语、公式和论证关系，支持结合上下文的选文与图片问答、选文翻译和证据核对，还可自动查询期刊分区、JCR、中科院分区、CCF/CORE 会议等级等出版信息并写入 Zotero 条目与标签。',
+    keywords: ['AI 论文助手', '论文精读', '结构化概览', '全文注解', '图片问答', '选文翻译', '证据核对', '期刊分区', 'JCR', '中科院分区', 'CCF', 'CORE'],
     releases: [],
     tags: [
       'ai',
