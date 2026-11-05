@@ -938,8 +938,8 @@ export const plugins: PluginInfoBase[] = [
   },
   {
     repo: 'DreamPerday/PaperLens-Zotero',
-    summaryZh: '在 PDF 阅读器侧栏进行论文问答、逐段注解和证据核对。',
-    keywords: ['论文问答', '精读', '证据核对'],
+    summaryZh: '帮助读懂和核对论文：在 PDF 侧栏生成结构化概览与全文注解，并支持选文、图片问答、翻译和证据核对。',
+    keywords: ['论文精读', '结构化概览', '全文注解', '图片问答', '选文翻译', '证据核对'],
     releases: [],
     tags: [
       'ai',
